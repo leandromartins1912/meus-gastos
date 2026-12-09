@@ -1,0 +1,13 @@
+# Dados pessoais (banco com gastos, faturas e contracheques) — nunca versionar
+dados/
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema
+Thumbs.db
+.DS_Store

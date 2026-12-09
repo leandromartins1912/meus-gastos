@@ -1,0 +1,11 @@
+services:
+  meus-gastos:
+    build: .
+    container_name: meus-gastos
+    ports:
+      - "5050:5050"        # troque o primeiro número para mudar a porta no seu PC
+    volumes:
+      - ./dados:/data      # o banco gastos.db fica na pasta ./dados
+    environment:
+      - TZ=America/Sao_Paulo
+    restart: unless-stopped
